@@ -1,0 +1,137 @@
+[
+  {
+    "id": 1,
+    "name": "Ikan Koi",
+    "type": "Air Tawar",
+    "origin": "Jepang",
+    "price": 150000,
+    "image": "assets/images/koi.png",
+    "description": "Ikan hias populer dengan warna yang indah dan jinak."
+  },
+  {
+    "id": 2,
+    "name": "Ikan Cupang",
+    "type": "Air Tawar",
+    "origin": "Asia Tenggara",
+    "price": 50000,
+    "image": "assets/images/cupang.png",
+    "description": "Ikan kecil dengan sirip cantik, sering dijadikan hobi koleksi."
+  },
+  {
+    "id": 3,
+    "name": "Ikan Arwana",
+    "type": "Air Tawar",
+    "origin": "Kalimantan",
+    "price": 2500000,
+    "image": "assets/images/arwana.png",
+    "description": "Ikan mewah dengan tubuh panjang berkilauan, dipercaya membawa hoki."
+  },
+  {
+    "id": 4,
+    "name": "Ikan Louhan",
+    "type": "Air Tawar",
+    "origin": "Hybrid Asia",
+    "price": 1200000,
+    "image": "assets/images/louhan.png",
+    "description": "Ikan hias dengan kepala jenong unik dan warna mencolok."
+  },
+  {
+    "id": 5,
+    "name": "Ikan Nila",
+    "type": "Air Tawar",
+    "origin": "Afrika",
+    "price": 30000,
+    "image": "assets/images/nila.png",
+    "description": "Ikan konsumsi yang sering dibudidayakan dan memiliki rasa lezat."
+  },
+  {
+    "id": 6,
+    "name": "Ikan Gurame",
+    "type": "Air Tawar",
+    "origin": "Indonesia",
+    "price": 60000,
+    "image": "assets/images/gurame.png",
+    "description": "Ikan konsumsi premium dengan daging tebal, cocok untuk masakan khas."
+  },
+  {
+    "id": 7,
+    "name": "Ikan Lele",
+    "type": "Air Tawar",
+    "origin": "Asia",
+    "price": 25000,
+    "image": "assets/images/lele.png",
+    "description": "Ikan dengan kumis panjang, mudah dibudidayakan dan populer untuk konsumsi."
+  },
+  {
+    "id": 8,
+    "name": "Ikan Mas",
+    "type": "Air Tawar",
+    "origin": "Eropa & Asia",
+    "price": 35000,
+    "image": "assets/images/ikan_mas.png",
+    "description": "Ikan konsumsi dengan rasa gurih, sering dijadikan bahan pepes atau goreng."
+  },
+  {
+    "id": 9,
+    "name": "Ikan Patin",
+    "type": "Air Tawar",
+    "origin": "Asia Tenggara",
+    "price": 45000,
+    "image": "assets/images/patin.png",
+    "description": "Ikan berdaging lembut, sering digunakan untuk sup atau gulai."
+  },
+  {
+    "id": 10,
+    "name": "Ikan Pari",
+    "type": "Air Laut",
+    "origin": "Laut Tropis",
+    "price": 180000,
+    "image": "assets/images/pari.png",
+    "description": "Ikan laut dengan tubuh pipih dan ekor panjang."
+  },
+  {
+    "id": 11,
+    "name": "Ikan Hiu",
+    "type": "Air Laut",
+    "origin": "Samudera Hindia",
+    "price": 5000000,
+    "image": "assets/images/hiu.png",
+    "description": "Predator laut besar yang dilindungi di beberapa wilayah."
+  },
+  {
+    "id": 12,
+    "name": "Ikan Tuna",
+    "type": "Air Laut",
+    "origin": "Samudera Pasifik",
+    "price": 250000,
+    "image": "assets/images/tuna.png",
+    "description": "Ikan laut berukuran besar yang menjadi bahan utama sushi."
+  },
+  {
+    "id": 13,
+    "name": "Ikan Kakap Merah",
+    "type": "Air Laut",
+    "origin": "Laut Tropis",
+    "price": 200000,
+    "image": "assets/images/kakap.png",
+    "description": "Ikan laut favorit untuk bakar dan masakan restoran."
+  },
+  {
+    "id": 14,
+    "name": "Ikan Baracuda",
+    "type": "Air Laut",
+    "origin": "Laut Tropis",
+    "price": 300000,
+    "image": "assets/images/baracuda.png",
+    "description": "Ikan predator dengan gigi tajam, cocok untuk pemancingan olahraga."
+  },
+  {
+    "id": 15,
+    "name": "Ikan Salmon",
+    "type": "Air Laut & Tawar",
+    "origin": "Amerika Utara",
+    "price": 400000,
+    "image": "assets/images/salmon.png",
+    "description": "Ikan sehat kaya omega-3, sering dipakai untuk sashimi."
+  }
+]

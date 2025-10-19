@@ -1,0 +1,48 @@
+{
+  "project_info": {
+    "project_number": "843121208079",
+    "firebase_url": "https://to-do-app-valen-default-rtdb.asia-southeast1.firebasedatabase.app",
+    "project_id": "to-do-app-valen",
+    "storage_bucket": "to-do-app-valen.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:843121208079:android:a71b816a2c359d74802c7a",
+        "android_client_info": {
+          "package_name": "com.valen.todoApp"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "843121208079-i8rrje42as0kico90hgtppit9bbo0qed.apps.googleusercontent.com",
+          "client_type": 1,
+          "android_info": {
+            "package_name": "com.valen.todoApp",
+            "certificate_hash": "97ccbee7178e3bccdd4b01c056f6be6579a31397"
+          }
+        },
+        {
+          "client_id": "843121208079-snsnqha5tqmv183blp01rcjdao0hrh4p.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyD7tkuSqb8fXybBq1Yu95q02KtpjTWjLyY"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": [
+            {
+              "client_id": "843121208079-snsnqha5tqmv183blp01rcjdao0hrh4p.apps.googleusercontent.com",
+              "client_type": 3
+            }
+          ]
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
